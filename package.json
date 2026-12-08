@@ -1,0 +1,12 @@
+{
+  "name": "neowise-candidate-triage-starter",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
